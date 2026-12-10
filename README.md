@@ -1,6 +1,6 @@
 # BookVerse · Red de bibliotecas
 
-[`docs/modelo-relacional.svg`](docs/modelo-relacional.svg)
+![`docs/modelo-relacional.svg`](docs/modelo-relacional.svg)
 
 ## Estructura principal
 ```
