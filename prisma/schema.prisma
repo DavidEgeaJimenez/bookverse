@@ -1,0 +1,98 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+  importFileExtension = "ts"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum EstadoEjemplar {
+  DISPONIBLE
+  PRESTADO
+  RESERVADO
+  BAJA
+}
+
+model Biblioteca {
+  id            Int        @id @default(autoincrement())
+  nombre        String
+  slug          String     @unique
+  descripcion   String
+  direccion     String
+  localidad     String
+  telefono      String?
+  email         String?
+  horario       String?
+  imagenUrl     String?
+  imagenPublicId String?
+  createdAt     DateTime   @default(now())
+  updatedAt     DateTime   @updatedAt
+  ejemplares    Ejemplar[]
+
+  @@index([localidad])
+}
+
+model Libro {
+  id              Int          @id @default(autoincrement())
+  titulo          String
+  slug            String       @unique
+  isbn            String       @unique
+  sinopsis        String
+  editorial       String?
+  anioPublicacion Int?
+  genero          String
+  portadaUrl      String?
+  portadaPublicId String?
+  destacado       Boolean      @default(false)
+  createdAt       DateTime     @default(now())
+  updatedAt       DateTime     @updatedAt
+  autores         LibroAutor[]
+  ejemplares      Ejemplar[]
+
+  @@index([titulo])
+  @@index([genero])
+}
+
+model Autor {
+  id           Int          @id @default(autoincrement())
+  nombre       String
+  apellidos    String
+  biografia    String?
+  nacionalidad String?
+  fotoUrl      String?
+  fotoPublicId String?
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+  libros       LibroAutor[]
+
+  @@index([apellidos, nombre])
+}
+
+model LibroAutor {
+  libroId Int
+  autorId Int
+  orden   Int?
+  libro   Libro @relation(fields: [libroId], references: [id], onDelete: Cascade)
+  autor   Autor @relation(fields: [autorId], references: [id], onDelete: Cascade)
+
+  @@id([libroId, autorId])
+  @@index([autorId])
+}
+
+model Ejemplar {
+  id           Int            @id @default(autoincrement())
+  codigo       String         @unique
+  estado       EstadoEjemplar @default(DISPONIBLE)
+  ubicacion    String?
+  fechaAlta    DateTime       @default(now())
+  bibliotecaId Int
+  libroId      Int
+  biblioteca   Biblioteca    @relation(fields: [bibliotecaId], references: [id], onDelete: Restrict)
+  libro        Libro          @relation(fields: [libroId], references: [id], onDelete: Restrict)
+
+  @@index([bibliotecaId])
+  @@index([libroId])
+  @@index([estado])
+}
