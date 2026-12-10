@@ -3,7 +3,7 @@
 [`docs/modelo-relacional.svg`](docs/modelo-relacional.svg)
 
 ## Estructura principal
-
+```
 bookverse/
 ├── docs/
 │   └── modelo-relacional.svg
