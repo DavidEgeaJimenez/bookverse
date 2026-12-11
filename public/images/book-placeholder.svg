@@ -1,1 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800"><rect width="600" height="800" fill="#e9e3d6"/><path d="M116 170h302a42 42 0 0 1 42 42v398H158a42 42 0 0 1-42-42z" fill="#173c35"/><path d="M158 610c-23 0-42-19-42-42V212c0-23 19-42 42-42h260v398H158" fill="#28594c"/><path d="M300 190v400" stroke="#d5b78e" stroke-width="8"/><path d="M190 290h190M190 330h155M190 370h172" stroke="#f5f0e6" stroke-width="10" stroke-linecap="round" opacity=".8"/><text x="300" y="520" text-anchor="middle" fill="#f5f0e6" font-family="Georgia,serif" font-size="44">BOOKVERSE</text><text x="300" y="560" text-anchor="middle" fill="#d5b78e" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">UNA RED DE HISTORIAS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-labelledby="title desc">
+  <title id="title">Portada no disponible</title>
+  <desc id="desc">Ilustración de un libro de tapa dura de BookVerse sobre un fondo de papel.</desc>
+  <defs>
+    <pattern id="paper-grain" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="5" r=".65" fill="#74818A" opacity=".12"/>
+      <circle cx="15" cy="16" r=".5" fill="#74818A" opacity=".1"/>
+    </pattern>
+    <filter id="book-shadow" x="-25%" y="-20%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="13"/>
+      <feOffset dx="12" dy="18" result="offset"/>
+      <feColorMatrix in="offset" type="matrix"
+        values="0 0 0 0 0.15  0 0 0 0 0.21  0 0 0 0 0.25  0 0 0 .20 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="600" height="800" fill="#E9EDF0"/>
+  <rect width="600" height="800" fill="url(#paper-grain)"/>
+  <path d="M0 640c120-38 221-33 319 1 98 34 191 36 281-1v160H0z" fill="#DCE2E6" opacity=".58"/>
+  <ellipse cx="314" cy="663" rx="205" ry="30" fill="#26343D" opacity=".12"/>
+
+  <g filter="url(#book-shadow)" transform="rotate(-2.2 300 390)">
+    <!-- Bloque de páginas y tapa trasera -->
+    <path d="M139 126h302c20 0 37 17 37 38v492c0 11-9 20-20 20H176c-20 0-37-17-37-37z"
+          fill="#F7F8F8" stroke="#DCE2E6" stroke-width="3"/>
+    <path d="M440 147c15 5 24 16 24 33v458c0 20-5 28-19 35V174c0-12-2-20-5-27z"
+          fill="#DCE2E6"/>
+    <!-- Tapa -->
+    <path d="M118 111h298c21 0 38 17 38 38v493c0 11-9 20-20 20H156c-21 0-38-17-38-38z"
+          fill="#263D4C"/>
+    <path d="M118 111h41v551h-3c-21 0-38-17-38-38z" fill="#3C5768"/>
+    <path d="M157 111v550" stroke="#74818A" stroke-width="2" opacity=".65"/>
+    <path d="M137 133v500" stroke="#DCE2E6" stroke-width="1" opacity=".35"/>
+    <!-- Filete editorial -->
+    <path d="M184 164h209v426H184z" fill="none" stroke="#7B733E" stroke-width="2"/>
+    <path d="M198 178h181v398H198z" fill="none" stroke="#7B733E" stroke-width=".8" opacity=".7"/>
+
+    <!-- Motivo de libro abierto -->
+    <path d="M223 292c25-10 48-6 69 7v73c-21-13-44-17-69-7z"
+          fill="#F7F8F8" stroke="#DCE2E6" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M361 292c-25-10-48-6-69 7v73c21-13 44-17 69-7z"
+          fill="#E9EDF0" stroke="#DCE2E6" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M292 299v73" stroke="#7B733E" stroke-width="2"/>
+    <path d="M237 310c14-4 29-3 43 4M237 323c14-4 29-3 43 4M347 310c-14-4-29-3-43 4M347 323c-14-4-29-3-43 4"
+          fill="none" stroke="#74818A" stroke-width="1.5" stroke-linecap="round"/>
+
+    <text x="290" y="431" text-anchor="middle" fill="#F7F8F8"
+          font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="2">BOOKVERSE</text>
+    <path d="M232 450h116" stroke="#7B733E" stroke-width="2"/>
+    <text x="290" y="482" text-anchor="middle" fill="#DCE2E6"
+          font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3">UNA RED DE HISTORIAS</text>
+    <text x="290" y="548" text-anchor="middle" fill="#E9EDF0"
+          font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" opacity=".9">Cada libro tiene su lugar</text>
+    <circle cx="290" cy="575" r="3" fill="#7B733E"/>
+  </g>
+
+  <text x="300" y="745" text-anchor="middle" fill="#74818A"
+        font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4">PORTADA NO DISPONIBLE</text>
+</svg>

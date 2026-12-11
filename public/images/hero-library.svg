@@ -1,1 +1,206 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760"><defs><linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f3eadb"/><stop offset="1" stop-color="#d9c6a9"/></linearGradient><linearGradient id="wood" x2="0" y2="1"><stop stop-color="#86583d"/><stop offset="1" stop-color="#4b3027"/></linearGradient></defs><rect width="1200" height="760" fill="url(#wall)"/><rect y="570" width="1200" height="190" fill="#9c7658"/><rect x="80" y="95" width="430" height="475" rx="8" fill="url(#wood)"/><rect x="690" y="95" width="430" height="475" rx="8" fill="url(#wood)"/><g fill="#d8b27c"><rect x="105" y="122" width="380" height="9"/><rect x="105" y="265" width="380" height="9"/><rect x="105" y="410" width="380" height="9"/><rect x="715" y="122" width="380" height="9"/><rect x="715" y="265" width="380" height="9"/><rect x="715" y="410" width="380" height="9"/></g><g fill="#e5c7a0"><rect x="125" y="145" width="35" height="118"/><rect x="165" y="158" width="47" height="105"/><rect x="219" y="137" width="31" height="126"/><rect x="257" y="155" width="54" height="108"/><rect x="318" y="142" width="42" height="121"/><rect x="366" y="151" width="45" height="112"/><rect x="417" y="137" width="48" height="126"/><rect x="735" y="145" width="42" height="118"/><rect x="782" y="156" width="38" height="107"/><rect x="827" y="138" width="49" height="125"/><rect x="882" y="151" width="35" height="112"/><rect x="924" y="137" width="53" height="126"/><rect x="985" y="151" width="38" height="112"/><rect x="1028" y="140" width="42" height="123"/></g><g fill="#b8764e"><rect x="125" y="286" width="46" height="118"/><rect x="178" y="300" width="36" height="104"/><rect x="221" y="284" width="55" height="120"/><rect x="284" y="297" width="42" height="107"/><rect x="334" y="281" width="52" height="123"/><rect x="394" y="295" width="71" height="109"/><rect x="735" y="285" width="49" height="119"/><rect x="790" y="297" width="35" height="107"/><rect x="831" y="282" width="56" height="122"/><rect x="894" y="295" width="43" height="109"/><rect x="945" y="281" width="51" height="123"/><rect x="1004" y="296" width="66" height="108"/></g><rect x="450" y="490" width="300" height="100" rx="20" fill="#f4eee3"/><rect x="475" y="455" width="250" height="60" rx="12" fill="#28594c"/><path d="M590 455v-90h20v90" fill="#d4b68b"/><circle cx="600" cy="328" r="58" fill="#e5c7a0"/><path d="M547 314q53-80 106 0v34H547z" fill="#173c35"/><rect x="560" y="525" width="80" height="10" rx="5" fill="#d4b68b"/><text x="600" y="700" text-anchor="middle" font-family="Georgia,serif" font-size="32" fill="#3e3027">UN LUGAR PARA CADA HISTORIA</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Interior de una biblioteca BookVerse</title>
+  <desc id="desc">Ilustración de una biblioteca tranquila con estanterías llenas de libros, una mesa de lectura y plantas.</desc>
+  <defs>
+    <pattern id="wall-paper" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="7" r=".7" fill="#74818A" opacity=".11"/>
+      <circle cx="19" cy="21" r=".55" fill="#74818A" opacity=".08"/>
+    </pattern>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9"/>
+      <feOffset dx="0" dy="8" result="blur"/>
+      <feColorMatrix in="blur" type="matrix"
+        values="0 0 0 0 0.15  0 0 0 0 0.21  0 0 0 0 0.25  0 0 0 .18 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="window-light" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F7F8F8"/>
+      <stop offset="1" stop-color="#DCE2E6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pared y suelo -->
+  <rect width="1200" height="760" fill="#F7F8F8"/>
+  <rect width="1200" height="590" fill="url(#wall-paper)"/>
+  <path d="M0 580h1200v180H0z" fill="#DCE2E6"/>
+  <path d="M0 601c220-13 420-10 600 0s390 13 600 0" fill="none" stroke="#74818A" stroke-width="2" opacity=".19"/>
+  <path d="M120 760l110-180M380 760l54-180M820 760l-54-180M1080 760L970 580" stroke="#74818A" stroke-width="1.2" opacity=".12"/>
+
+  <!-- Luz de ventana -->
+  <g opacity=".95">
+    <path d="M500 55h200v390H500z" fill="#DCE2E6"/>
+    <path d="M514 69h172v362H514z" fill="url(#window-light)"/>
+    <path d="M600 69v362M514 250h172" stroke="#4B6F83" stroke-width="8" opacity=".75"/>
+    <path d="M526 81l63 0M526 95l44 0" stroke="#fff" stroke-width="3" opacity=".7"/>
+    <path d="M500 445h200" stroke="#263D4C" stroke-width="10"/>
+  </g>
+
+  <!-- Estantería izquierda -->
+  <g filter="url(#soft-shadow)">
+    <rect x="62" y="88" width="364" height="496" rx="3" fill="#263D4C"/>
+    <rect x="76" y="102" width="336" height="468" fill="#3C5768"/>
+    <rect x="76" y="102" width="10" height="468" fill="#26343D" opacity=".35"/>
+    <rect x="76" y="232" width="336" height="13" fill="#263D4C"/>
+    <rect x="76" y="389" width="336" height="13" fill="#263D4C"/>
+    <rect x="76" y="551" width="336" height="19" fill="#263D4C"/>
+    <!-- Libros fila superior -->
+    <g>
+      <path d="M94 111h31v115H94z" fill="#800000"/>
+      <path d="M130 119h26v107h-26z" fill="#E9EDF0"/>
+      <path d="M161 108h37v118h-37z" fill="#7B733E"/>
+      <path d="M203 116h29v110h-29z" fill="#4B6F83"/>
+      <path d="M237 105h42v121h-42z" fill="#DCE2E6"/>
+      <path d="M284 116h30v110h-30z" fill="#26343D"/>
+      <path d="M319 108h39v118h-39z" fill="#800000"/>
+      <path d="M363 118h31v108h-31z" fill="#E9EDF0"/>
+      <g fill="none" stroke="#F7F8F8" stroke-width="1.6" opacity=".62">
+        <path d="M100 121v94M136 129v88M168 119v97M209 128v88M245 117v99M290 128v88M325 119v97M369 130v86"/>
+        <path d="M101 193h17M168 191h22M245 190h26M325 194h24"/>
+      </g>
+    </g>
+    <!-- Libros fila media -->
+    <g>
+      <path d="M93 252h40v129H93z" fill="#4B6F83"/>
+      <path d="M139 263h27v118h-27z" fill="#800000"/>
+      <path d="M172 250h34v131h-34z" fill="#E9EDF0"/>
+      <path d="M212 258h43v123h-43z" fill="#7B733E"/>
+      <path d="M262 248h29v133h-29z" fill="#26343D"/>
+      <path d="M298 260h39v121h-39z" fill="#DCE2E6"/>
+      <path d="M344 252h28v129h-28z" fill="#800000"/>
+      <path d="M379 265h22v116h-22z" fill="#4B6F83"/>
+      <g fill="none" stroke="#74818A" stroke-width="1.7" opacity=".75">
+        <path d="M100 265v105M146 275v96M179 263v106M220 271v100M269 262v108M305 273v98M351 265v105M385 277v94"/>
+        <path d="M178 355h22M305 355h25"/>
+      </g>
+    </g>
+    <!-- Libros fila inferior -->
+    <g>
+      <path d="M94 414h28v131H94z" fill="#E9EDF0"/>
+      <path d="M128 424h40v121h-40z" fill="#26343D"/>
+      <path d="M174 411h31v134h-31z" fill="#800000"/>
+      <path d="M211 421h28v124h-28z" fill="#4B6F83"/>
+      <path d="M245 408h45v137h-45z" fill="#7B733E"/>
+      <path d="M297 419h34v126h-34z" fill="#E9EDF0"/>
+      <path d="M337 411h30v134h-30z" fill="#26343D"/>
+      <path d="M373 423h28v122h-28z" fill="#800000"/>
+      <g fill="none" stroke="#74818A" stroke-width="1.5" opacity=".65">
+        <path d="M101 427v106M135 437v96M181 424v109M218 434v99M253 421v112M304 432v101M344 424v109M380 436v97"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Estantería derecha -->
+  <g filter="url(#soft-shadow)">
+    <rect x="774" y="88" width="364" height="496" rx="3" fill="#263D4C"/>
+    <rect x="788" y="102" width="336" height="468" fill="#3C5768"/>
+    <rect x="1114" y="102" width="10" height="468" fill="#26343D" opacity=".35"/>
+    <rect x="788" y="232" width="336" height="13" fill="#263D4C"/>
+    <rect x="788" y="389" width="336" height="13" fill="#263D4C"/>
+    <rect x="788" y="551" width="336" height="19" fill="#263D4C"/>
+    <!-- Libros fila superior -->
+    <g>
+      <path d="M806 117h35v109h-35z" fill="#7B733E"/>
+      <path d="M846 108h28v118h-28z" fill="#800000"/>
+      <path d="M880 115h43v111h-43z" fill="#E9EDF0"/>
+      <path d="M929 105h31v121h-31z" fill="#4B6F83"/>
+      <path d="M966 118h40v108h-40z" fill="#26343D"/>
+      <path d="M1012 108h28v118h-28z" fill="#DCE2E6"/>
+      <path d="M1046 116h39v110h-39z" fill="#800000"/>
+      <path d="M1091 106h23v120h-23z" fill="#7B733E"/>
+      <g fill="none" stroke="#74818A" stroke-width="1.6" opacity=".65">
+        <path d="M813 128v88M853 119v97M887 126v90M936 116v100M973 129v87M1019 119v97M1053 127v89M1098 117v99"/>
+        <path d="M888 192h28M1053 193h25"/>
+      </g>
+    </g>
+    <!-- Libros fila media -->
+    <g>
+      <path d="M805 258h29v123h-29z" fill="#800000"/>
+      <path d="M839 249h41v132h-41z" fill="#DCE2E6"/>
+      <path d="M886 260h28v121h-28z" fill="#7B733E"/>
+      <path d="M920 247h44v134h-44z" fill="#26343D"/>
+      <path d="M970 257h31v124h-31z" fill="#4B6F83"/>
+      <path d="M1007 250h39v131h-39z" fill="#E9EDF0"/>
+      <path d="M1052 263h27v118h-27z" fill="#800000"/>
+      <path d="M1085 253h29v128h-29z" fill="#7B733E"/>
+      <g fill="none" stroke="#74818A" stroke-width="1.6" opacity=".72">
+        <path d="M812 269v100M846 260v109M893 271v98M927 258v111M977 268v101M1014 261v108M1059 274v95M1092 264v105"/>
+      </g>
+    </g>
+    <!-- Libros fila inferior y algunos colocados en horizontal -->
+    <g>
+      <path d="M806 414h39v131h-39z" fill="#4B6F83"/>
+      <path d="M851 425h29v120h-29z" fill="#E9EDF0"/>
+      <path d="M886 411h43v134h-43z" fill="#800000"/>
+      <path d="M935 420h31v125h-31z" fill="#7B733E"/>
+      <path d="M972 409h27v136h-27z" fill="#26343D"/>
+      <path d="M1005 423h42v122h-42z" fill="#DCE2E6"/>
+      <path d="M1053 412h27v133h-27z" fill="#4B6F83"/>
+      <path d="M1086 426h28v119h-28z" fill="#800000"/>
+      <g fill="none" stroke="#74818A" stroke-width="1.5" opacity=".65">
+        <path d="M813 426v106M858 437v95M893 423v109M942 432v100M979 421v111M1012 435v98M1060 424v108M1093 438v95"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Planta a la izquierda, con hojas irregulares -->
+  <g>
+    <path d="M44 585h90l-10 82H55z" fill="#3C5768"/>
+    <path d="M54 585h70" stroke="#7B733E" stroke-width="4"/>
+    <path d="M88 584c-5-49-33-76-48-91M89 584c9-54 34-77 57-91M88 584c-2-70 3-99 4-126"
+          fill="none" stroke="#7B733E" stroke-width="5" stroke-linecap="round"/>
+    <path d="M43 493c-23-27-13-55 12-55 22 0 28 24 24 47-13 7-25 10-36 8z"
+          fill="#7B733E"/>
+    <path d="M123 493c20-27 13-54-11-55-23-1-30 24-25 47 12 8 24 10 36 8z"
+          fill="#4B6F83"/>
+    <path d="M80 458c-12-31 1-51 22-47 20 4 22 28 12 48-13 3-23 3-34-1z"
+          fill="#3C5768"/>
+  </g>
+
+  <!-- Planta derecha -->
+  <g>
+    <path d="M1064 585h92l-11 84h-70z" fill="#3C5768"/>
+    <path d="M1075 585h70" stroke="#7B733E" stroke-width="4"/>
+    <path d="M1110 585c-7-43-25-66-49-85M1110 585c4-56 24-83 43-105M1110 585c-2-67-2-91-3-122"
+          fill="none" stroke="#7B733E" stroke-width="5" stroke-linecap="round"/>
+    <path d="M1060 500c-23-27-13-53 11-54 22-1 29 22 24 47-12 8-24 10-35 7z"
+          fill="#4B6F83"/>
+    <path d="M1142 480c23-26 14-52-10-54-22-2-30 21-26 46 12 8 24 11 36 8z"
+          fill="#7B733E"/>
+    <path d="M1092 459c-10-31 4-50 24-45 19 5 20 28 9 47-12 2-23 2-33-2z"
+          fill="#3C5768"/>
+  </g>
+
+  <!-- Mesa de lectura en primer plano -->
+  <g filter="url(#soft-shadow)">
+    <path d="M340 559c4-17 22-29 44-29h431c23 0 40 12 45 29l-17 25H357z" fill="#263D4C"/>
+    <path d="M355 581h491l-20 24H375z" fill="#3C5768"/>
+    <path d="M391 605h18v105h-18zM794 605h18v105h-18z" fill="#26343D"/>
+    <path d="M378 710h45M778 710h51" stroke="#26343D" stroke-width="8" stroke-linecap="round"/>
+    <!-- Libro abierto sobre la mesa -->
+    <path d="M515 540c34-13 66-9 91 8v28c-25-17-57-21-91-8z"
+          fill="#F7F8F8" stroke="#DCE2E6" stroke-width="2"/>
+    <path d="M697 540c-34-13-66-9-91 8v28c25-17 57-21 91-8z"
+          fill="#E9EDF0" stroke="#DCE2E6" stroke-width="2"/>
+    <path d="M606 548v28" stroke="#7B733E" stroke-width="2"/>
+    <path d="M529 549c18-4 39-2 58 7M529 559c18-4 39-2 58 7M683 549c-18-4-39-2-58 7M683 559c-18-4-39-2-58 7"
+          stroke="#74818A" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Lámpara de sobremesa, situada junto al libro abierto -->
+  <g>
+    <ellipse cx="748" cy="558" rx="28" ry="5" fill="#26343D" opacity=".24"/>
+    <path d="M748 553v-89" stroke="#263D4C" stroke-width="6" stroke-linecap="round"/>
+    <path d="M748 465l31-31" stroke="#263D4C" stroke-width="5" stroke-linecap="round"/>
+    <path d="M755 422q27-24 55 0l-10 25h-35z" fill="#7B733E"/>
+    <path d="M765 439h31" stroke="#F7F8F8" stroke-width="2" opacity=".8"/>
+    <path d="M735 555q13-8 26 0l-3 5h-20z" fill="#4B6F83"/>
+  </g>
+
+  <!-- Rótulo pequeño de la escena -->
+  <g opacity=".92">
+    <rect x="434" y="84" width="332" height="37" rx="18.5" fill="#F7F8F8" stroke="#DCE2E6"/>
+    <circle cx="456" cy="102.5" r="4" fill="#800000"/>
+    <text x="600" y="107" text-anchor="middle" fill="#263D4C"
+          font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2.2">UN LUGAR PARA CADA HISTORIA</text>
+  </g>
+</svg>
